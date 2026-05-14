@@ -1,0 +1,15 @@
+  .div p {
+    color: rgb(28, 228, 28);
+}
+
+.div > p {
+    color: blue;
+}
+ 
+.text + p {
+    color: blue;
+}
+ 
+.text ~ p {
+    color: blue;
+}

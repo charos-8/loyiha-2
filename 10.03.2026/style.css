@@ -1,0 +1,62 @@
+/* .box{
+    width: 140px;
+    height: 80px;
+    background: red;
+    animation-name:colorChange ;
+    animation-duration: 4s;
+}
+
+@keyframes colorChang{
+    from{
+        background: red;
+    }
+    to{
+        background: yellow;
+    }
+}
+
+.ball{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgb(0, 204, 255);
+    animation: tepPast 2s ease-in-out infinite;
+}
+
+@keyframes tepPast{
+0%{
+        transform: translateY(0);
+    }
+50%{
+    transform: translate(-50,20px);
+    background: red;
+}
+70%{
+    background-color: green;
+    transform: scale(2);
+}
+100%{
+transform: translateY(0);
+}
+
+} */
+
+
+:root{
+    ---asosiy-rang:#4a9730;
+    ---text-color:#e1f03d;
+}
+.title{
+    color: var(---asosiy-rang);
+}
+
+.button{
+    background: var(---asosiy-rang);
+    color: var(---text-color);
+}
+
+.footer{
+    color: var(---asosiy-rang);
+}
+
+

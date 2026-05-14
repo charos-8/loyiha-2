@@ -1,0 +1,49 @@
+/* .box{
+    width: 200px;
+    height: 150px;
+    border: 2px solid black;
+    margin-top: 80px;
+    margin-left: 150px;
+}
+h1{
+    text-align: center;
+   font-size: 20px;
+   animation:Salom 2s infinite alternate;
+   color:rgb(34, 255, 0)
+  
+}
+@keyframes Salom{
+0%{
+    transform: translateY(1px);
+    background-color:pink ;
+}
+50%{
+    transform: translateY(100px);
+    background-color:green ;
+}
+100%{
+    transform: translateY(3px);
+background-color: rgb(203, 80, 255);
+}
+
+} */
+
+:root{
+    --main:#3b3c96;
+    --asosiy:#ffd100;
+    --oxirgi:#53565a;
+}
+h1{
+    color: var(--main);
+}
+.Box{
+    width: 50px;
+    height: 45px;
+    background-color: #53565a;
+    color: rgb(255, 0, 162);
+}
+p{
+    background-color: #3b3c96;
+    border-radius: 5px;
+    color: rgb(192, 253, 255);
+}

@@ -1,0 +1,28 @@
+  /* .all{
+    display: flex;
+     justify-content: flex-start; 
+       justify-content: center;  
+     justify-content: space-between;  
+    justify-content: space-around;   
+   background-color: brown;
+
+} */
+/* .all div{
+    background: #f1f1f1;
+    margin: 10px;
+    padding: 20px;
+    font-size: 30px;
+}   */
+   *{
+    margin: 0;
+    padding: 0;
+
+   }
+   .all div{
+    display: flex;
+    /* justify-content: center; */
+     /* align-items: center; */
+    align-items: stretch; 
+    background-color: white;
+    height: 100vh;
+   }

@@ -1,0 +1,18 @@
+.hammasi{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-wrap: wrap-reverse;
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: column-reverse; */
+    gap:20px;
+    background:rgb(0, 204, 255) ;
+}
+
+.hammasi h1{
+    background: #f1f1f1;
+    margin: 10px;
+    padding: 20px;
+    font-size: 30px;
+}

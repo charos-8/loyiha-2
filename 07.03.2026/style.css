@@ -1,0 +1,14 @@
+
+.btn{
+    transition: all 0.4s ease;
+    border: none;
+    outline: none;
+    background-color: red;
+}
+
+.btn:hover{
+background: rgb(196, 2, 2);
+color: white;
+}
+
+

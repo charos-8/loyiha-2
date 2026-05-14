@@ -1,0 +1,59 @@
+
+
+body{
+    background-color: black;
+}
+
+
+
+
+.all {
+    width: 800px ;
+    height:750px ;
+    background-color: white;
+  margin-left: 750px;
+  margin-top:100px ;
+  position: relative;
+}
+
+.box{
+    box-shadow: inset 6px 6px 9px gray;
+   width: 150px; 
+   height: 150px;
+    margin-top:50px ;
+    margin-left:20px ;
+    position: absolute;
+    text-align: center;
+
+}
+
+.one{
+  width: 150px; 
+   height: 150px;
+    margin-top:50px ;
+    margin-left: 600px;
+    position: absolute;
+    text-align: center; 
+     box-shadow: inset 6px 6px 9px gray;
+}
+
+.two{
+   width: 150px; 
+   height: 150px;
+    margin-top:450px;
+    margin-left: 20px;
+    position: absolute;
+    text-align: center; 
+     box-shadow: inset 6px 6px 9px gray;  
+}
+
+.three{
+     width: 150px; 
+   height: 150px;
+    margin-top:450px ;
+    margin-left: 600px;
+    position: absolute;
+    text-align: center; 
+      box-shadow: inset 6px 6px 9px gray;
+     
+}

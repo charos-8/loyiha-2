@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #012a4a;
+    font-family: sans-serif;
+}
+.container{
+    max-width: 1440px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+h2{
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    transition: all .5s ease;
+    padding: 5px 8px;
+}
+
+nav{
+    display:flex ;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+a:not(:last-child){
+    margin-right: 20px;
+}
+
+button{
+    padding: 8px 12px;
+    color: white;
+    outline: none;
+    border: none;
+    cursor:pointer;
+    font-size: 18px;
+}
+
+.login{
+    background: none;
+}
+
+.join{
+    background-color:  #1478b6;
+    transition: none;
+}
+
+h4{
+   display: flex; 
+   justify-content: center;
+   color: #1478b6;
+   margin-top: 190px;
+   margin-bottom: 30px;
+
+}
+
+h1{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+p{
+color: white;
+display: flex;
+justify-content: center;
+margin: 30px;
+}
+
+.center-buttons{
+    display: flex;
+    justify-content: center;
+}
+.now{
+   background-color:#1478b6;
+   border:#1478b6;
+}
+
+.more{
+background-color: #012a4a;
+border: 2px solid #1478b6 ;
+border-radius: 4px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-one{
+    width: 300px;
+    height: 270px;
+    background-color: white;
+   display: flex;
+   margin-top: 190px;
+ justify-content: space-evenly;
+ padding-top: 30px;
+ margin-left: 50px;
+
+}
+
+.card-two{
+   width: 300px;
+    height: 270px;
+    background-color: white;
+   display: flex;
+   margin-top: 190px;
+ justify-content: space-evenly;
+ padding-top: 30px;
+ margin-left: 50px;  
+}
+
+.card-three{
+     width: 300px;
+    height: 270px;
+   background-color: #1478b6;
+   display: flex;
+   margin-top: 190px;
+ justify-content: space-evenly;
+ padding-top: 30px;
+ margin-left: 50px; 
+ margin-right: 50px;   
+}

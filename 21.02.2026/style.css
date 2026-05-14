@@ -1,0 +1,33 @@
+  /* li:first-child{
+    color:red
+  } 
+
+  li:last-child{
+    color:blue;
+  }
+
+  li:nth-child(3){
+    color:green
+  }
+
+  li:nth-child(2){
+    color:rgb(183, 34, 171);
+  } */
+
+  /* .text::first-letter{
+    color: red;
+    font-weight:800 ;
+  }
+
+  .news::first-line{
+    color: red;
+    font-weight:800 ;
+  } */
+   .title::before{
+    content:"👌";
+    font-weight:bold;
+    color:red;
+   }
+   .title::after{
+    content:"😊"
+   }

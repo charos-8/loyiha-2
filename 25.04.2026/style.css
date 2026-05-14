@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-image:url("./image/Без\ названия.jpg") ;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+h3{
+    font-size:32px ;
+    color: white;
+}
+
+a:not(:last-child){
+    margin-right: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+button{
+    background-color: brown;
+    border-radius: 50px;
+    color:white;
+}
+
+
+
+nav{
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;  
+      display: flex;
+
+}
+
+h4{
+    color: white;
+      display: flex;
+    align-items: center;
+    justify-content: center; 
+ 
+ 
+
+} 
+.center{
+    align-items: center;
+    justify-content: center;
+    text-decoration: column;
+      display: flex;
+      padding: 80px;
+      
+}
